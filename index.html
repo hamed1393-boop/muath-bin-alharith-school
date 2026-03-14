@@ -1,0 +1,1155 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لوحة قيادة التميز المدرسي</title>
+  <link rel="stylesheet" href="style.css?v=11" />
+
+</head>
+
+<body>
+
+  <div class="dashboard-layout">
+
+    <aside class="sidebar">
+      <div class="brand-box">
+        <h1>لوحة قيادة التميز المدرسي</h1>
+        <p>مدرسة معاذ بن الحارث الابتدائية</p>
+      </div>
+
+      <nav class="sidebar-menu">
+  <a href="javascript:void(0)" class="menu-item active" data-section="topSection">الرئيسية</a>
+
+  <div class="sidebar-group">
+    <a href="javascript:void(0)" class="menu-item has-submenu" data-section="indicatorsSection">المؤشرات</a>
+
+    <div class="sidebar-submenu">
+      <a href="javascript:void(0)" class="menu-item sub-item" data-section="indicatorsSection">مؤشرات المجالات الرئيسية</a>
+      <a href="javascript:void(0)" class="menu-item sub-item" data-section="teachingSection">مجال التدريس</a>
+      <a href="javascript:void(0)" class="menu-item sub-item" data-section="learningOutcomesSection">مجال نواتج التعلم</a>
+      <a href="javascript:void(0)" class="menu-item sub-item" data-section="studentGuidanceSection">مجال التوجيه الطلابي</a>
+      <a href="javascript:void(0)" class="menu-item sub-item" data-section="schoolActivitiesSection">مجال الأنشطة المدرسية</a>
+      <a href="javascript:void(0)" class="menu-item sub-item" data-section="continuousDevelopmentSection">مجال التطوير المستمر</a>
+    </div>
+  </div>
+
+  <a href="javascript:void(0)" class="menu-item" data-section="improvementsSection">التحسينات</a>
+  <a href="javascript:void(0)" class="menu-item" data-section="evidenceSection">الشواهد</a>
+  <a href="javascript:void(0)" class="menu-item" data-section="updatesSection">التحديثات</a>
+  <a href="javascript:void(0)" class="menu-item" data-section="reportsSection">التقارير</a>
+  <a href="javascript:void(0)" class="menu-item" data-section="alertsSection">مركز التنبيهات الذكي</a>
+</nav>
+
+      <div class="sidebar-footer">
+        <p>العام الدراسي: <span id="academicYearSide">...</span></p>
+      </div>
+      <div class="copyright-badge">
+    © 2026 حامد العبيدي | v4.0.0 Stable
+  </div>
+    </aside>
+
+    <main class="main-area">
+
+      <section id="topSection" data-page-section>
+        <div class="top-header-main">
+          <div>
+            <h2>الواجهة الرئيسية</h2>
+            <p id="schoolName">جارٍ تحميل بيانات المدرسة...</p>
+          </div>
+
+          <div class="header-badges-row">
+            <div class="header-badge">
+              <span>آخر تحديث</span>
+              <strong id="lastUpdateCard">...</strong>
+            </div>
+
+            <div class="header-badge header-badge-soft">
+              <span>مستوى الجاهزية</span>
+              <strong id="readinessLevel">جيد</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="kpi-grid">
+        <div class="kpi-card kpi-school">
+          <div class="kpi-top">
+            <h3>اسم المدرسة</h3>
+            <span class="kpi-icon">🏫</span>
+          </div>
+          <p id="schoolNameCard">...</p>
+          <small>الهوية المؤسسية</small>
+        </div>
+
+        <div class="kpi-card kpi-project">
+          <div class="kpi-top">
+            <h3>عنوان المشروع</h3>
+            <span class="kpi-icon">📊</span>
+          </div>
+          <p id="projectTitleCard">...</p>
+          <small>منظومة التحسين</small>
+        </div>
+
+        <div class="kpi-card kpi-year">
+          <div class="kpi-top">
+            <h3>العام الدراسي</h3>
+            <span class="kpi-icon">📚</span>
+          </div>
+          <p id="academicYearCard">...</p>
+          <small>العام المعتمد</small>
+        </div>
+
+        <div class="kpi-card kpi-count">
+          <div class="kpi-top">
+            <h3>عدد المؤشرات</h3>
+            <span class="kpi-icon">📌</span>
+          </div>
+          <p id="indicatorsCount">0</p>
+          <small>إجمالي المؤشرات</small>
+        </div>
+
+        <div class="kpi-card kpi-current">
+          <div class="kpi-top">
+            <h3>متوسط الأداء الحالي</h3>
+            <span class="kpi-icon">📈</span>
+          </div>
+          <p id="avgCurrentValue">0%</p>
+          <small>الوضع الراهن</small>
+        </div>
+
+        <div class="kpi-card kpi-target">
+          <div class="kpi-top">
+            <h3>متوسط المستهدف</h3>
+            <span class="kpi-icon">🎯</span>
+          </div>
+          <p id="avgTargetValue">0%</p>
+          <small>المستوى المأمول</small>
+        </div>
+
+        <div class="kpi-card kpi-followup">
+          <div class="kpi-top">
+            <h3>المؤشرات التي تحتاج متابعة</h3>
+            <span class="kpi-icon">⚠️</span>
+          </div>
+          <p id="needsFollowUpCount">0</p>
+          <small>نقاط الأولوية</small>
+        </div>
+
+        <div class="kpi-card kpi-improve">
+          <div class="kpi-top">
+            <h3>عدد التحسينات</h3>
+            <span class="kpi-icon">✨</span>
+          </div>
+          <p id="improvementsCount">0</p>
+          <small>الإجراءات التطويرية</small>
+        </div>
+      </section>
+
+      <section id="indicatorsSection" class="panel panel-large" data-page-section style="display: none;">
+  <div class="panel-head">
+    <h3>مؤشرات المجالات الرئيسة</h3>
+    <p class="panel-subtitle">عرض مقارن لتقدم المجالات الخمسة مع مؤشر عام لأداء المدرسة</p>
+  </div>
+  
+  
+  <div class="domains-overview-card">
+    <div class="domains-bar-header">
+      <h4>مقارنة التقدم بين المجالات</h4>
+    </div>
+    <div class="domains-bar-wrap">
+      <canvas id="domainsBarChart"></canvas>
+    </div>
+  </div>
+
+  <div class="domains-donuts-grid">
+    <div class="domain-donut-card overall-donut-card">
+      <h4>الإنجاز العام للمدرسة</h4>
+      <div class="domain-donut-wrap">
+        <canvas id="overallSchoolDonut"></canvas>
+        <div class="domain-donut-center">
+          <span>التقدم</span>
+          <strong id="overallSchoolValue">0%</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="domain-donut-card">
+      <h4>التدريس</h4>
+      <div class="domain-donut-wrap">
+        <canvas id="teachingDonut"></canvas>
+        <div class="domain-donut-center">
+          <span>التقدم</span>
+          <strong id="teachingValue">0%</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="domain-donut-card">
+      <h4>نواتج التعلم</h4>
+      <div class="domain-donut-wrap">
+        <canvas id="learningOutcomesDonut"></canvas>
+        <div class="domain-donut-center">
+          <span>التقدم</span>
+          <strong id="learningOutcomesValue">0%</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="domain-donut-card">
+      <h4>التوجيه الطلابي</h4>
+      <div class="domain-donut-wrap">
+        <canvas id="studentGuidanceDonut"></canvas>
+        <div class="domain-donut-center">
+          <span>التقدم</span>
+          <strong id="studentGuidanceValue">0%</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="domain-donut-card">
+      <h4>الأنشطة المدرسية</h4>
+      <div class="domain-donut-wrap">
+        <canvas id="schoolActivitiesDonut"></canvas>
+        <div class="domain-donut-center">
+          <span>التقدم</span>
+          <strong id="schoolActivitiesValue">0%</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="domain-donut-card">
+      <h4>التطوير المستمر</h4>
+      <div class="domain-donut-wrap">
+        <canvas id="continuousDevelopmentDonut"></canvas>
+        <div class="domain-donut-center">
+          <span>التقدم</span>
+          <strong id="continuousDevelopmentValue">0%</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+        <section class="panel chart-panel performance-panel">
+          <div class="panel-head">
+            <h3>مقارنة الأداء الحالي بالمستهدف</h3>
+            <p class="panel-subtitle">مقارنة مرئية بين مستوى الأداء الحالي والقيم المستهدفة للمؤشرات</p>
+          </div>
+
+          <div class="performance-chart-wrap">
+            <canvas id="indicatorsChart"></canvas>
+          </div>
+
+         <div id="mainIndicatorsDonutsGrid" class="main-indicators-donuts-grid"></div>
+
+          <div class="performance-legend-cards">
+            <div class="legend-info-card current-card">
+              <span class="legend-dot current-dot"></span>
+              <div>
+                <h4>الأداء الحالي</h4>
+                <p>القيمة الفعلية المسجلة للمؤشر</p>
+              </div>
+            </div>
+
+            <div class="legend-info-card target-card">
+              <span class="legend-dot target-dot"></span>
+              <div>
+                <h4>المستهدف</h4>
+                <p>القيمة التي تسعى الخطة للوصول إليها</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel chart-panel donut-panel">
+          <div class="panel-head">
+            <h3>توزيع حالات المؤشرات</h3>
+            <p class="panel-subtitle">عرض بصري لحالة مؤشرات التحسين المدرسي</p>
+          </div>
+
+          <div class="donut-chart-wrap">
+            <canvas id="statusChart"></canvas>
+            <div class="donut-center-label">
+              <span>إجمالي</span>
+              <strong id="statusChartTotal">0</strong>
+              <small>مؤشر</small>
+            </div>
+          </div>
+
+          <div class="status-summary-grid">
+            <div class="status-summary-card warning-card">
+              <span class="dot warning-dot"></span>
+              <div>
+                <h4>يحتاج متابعة</h4>
+                <strong id="warningCount">0</strong>
+              </div>
+            </div>
+
+            <div class="status-summary-card good-card">
+              <span class="dot good-dot"></span>
+              <div>
+                <h4>في المسار الصحيح</h4>
+                <strong id="goodCount">0</strong>
+              </div>
+            </div>
+
+            <div class="status-summary-card strong-card">
+              <span class="dot strong-dot"></span>
+              <div>
+                <h4>متقدم</h4>
+                <strong id="strongCount">0</strong>
+              </div>
+            </div>
+
+            <div class="status-summary-card done-card">
+              <span class="dot done-dot"></span>
+              <div>
+                <h4>مكتمل</h4>
+                <strong id="doneCount">0</strong>
+              </div>
+            </div>
+          </div>
+        </section>
+       
+
+<section id="teachingSection" class="panel panel-large" data-page-section style="display: none;">
+  <div class="panel-head">
+    <h3>مؤشرات مجال التدريس</h3>
+    <p class="panel-subtitle">عرض تقدم مجال التدريس عبر الأعمدة والدونات</p>
+  </div>
+
+  <div class="teaching-overview-card">
+    <div class="teaching-bar-header">
+      <h4>مقارنة مؤشرات مجال التدريس</h4>
+    </div>
+    <div class="teaching-bar-wrap">
+      <canvas id="teachingBarChart"></canvas>
+    </div>
+  </div>
+
+  <div class="teaching-donuts-grid">
+    <div class="teaching-donut-card teaching-main-donut-card">
+      <h4>الإنجاز العام لمجال التدريس</h4>
+      <div class="teaching-donut-wrap">
+        <canvas id="teachingMainDonut"></canvas>
+        <div class="teaching-donut-center">
+          <span>التقدم</span>
+          <strong id="teachingMainValue">70.65%</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="teaching-donut-card">
+      <h4>(2-1-1-1)</h4>
+      <div class="teaching-donut-wrap">
+        <canvas id="teachingDonut1"></canvas>
+        <div class="teaching-donut-center">
+          <span>التقدم</span>
+          <strong id="teachingValue1">70.50%</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="teaching-donut-card">
+      <h4>(2-1-1-3)</h4>
+      <div class="teaching-donut-wrap">
+        <canvas id="teachingDonut2"></canvas>
+        <div class="teaching-donut-center">
+          <span>التقدم</span>
+          <strong id="teachingValue2">74.25%</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="teaching-donut-card">
+      <h4>(2-1-1-10)</h4>
+      <div class="teaching-donut-wrap">
+        <canvas id="teachingDonut3"></canvas>
+        <div class="teaching-donut-center">
+          <span>التقدم</span>
+          <strong id="teachingValue3">74.25%</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="teaching-donut-card">
+      <h4>(4-1-1-2)</h4>
+      <div class="teaching-donut-wrap">
+        <canvas id="teachingDonut4"></canvas>
+        <div class="teaching-donut-center">
+          <span>التقدم</span>
+          <strong id="teachingValue4">64.25%</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="teaching-donut-card">
+      <h4>(2-2-1-1)</h4>
+      <div class="teaching-donut-wrap">
+        <canvas id="teachingDonut5"></canvas>
+        <div class="teaching-donut-center">
+          <span>التقدم</span>
+          <strong id="teachingValue5">69.75%</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="teaching-donut-card">
+      <h4>(2-1-1-7)</h4>
+      <div class="teaching-donut-wrap">
+        <canvas id="teachingDonut6"></canvas>
+        <div class="teaching-donut-center">
+          <span>التقدم</span>
+          <strong id="teachingValue6">69.25%</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="learningOutcomesSection" class="panel panel-large" data-page-section style="display: none;">
+  <div class="panel-head">
+    <h3>مؤشرات مجال نواتج التعلم</h3>
+    <p class="panel-subtitle">عرض تقدم مجال نواتج التعلم عبر الأعمدة والدونات</p>
+  </div>
+
+  <div class="learning-overview-card">
+    <div class="learning-bar-header">
+      <h4>مقارنة مؤشرات مجال نواتج التعلم</h4>
+    </div>
+    <div class="learning-bar-wrap">
+      <canvas id="learningBarChart"></canvas>
+    </div>
+  </div>
+
+  <div class="learning-donuts-grid">
+    <div class="learning-donut-card learning-main-donut-card">
+      <h4>الإنجاز العام لمجال نواتج التعلم</h4>
+      <div class="learning-donut-wrap">
+        <canvas id="learningMainDonut"></canvas>
+        <div class="learning-donut-center">
+          <span>التقدم</span>
+          <strong id="learningMainValue">66.29%</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="learning-donut-card">
+      <h4>(3-2-1-6)</h4>
+      <div class="learning-donut-wrap">
+        <canvas id="learningDonut1"></canvas>
+        <div class="learning-donut-center">
+          <span>التقدم</span>
+          <strong id="learningValue1">69.50%</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="learning-donut-card">
+      <h4>(3-1-1-1)</h4>
+      <div class="learning-donut-wrap">
+        <canvas id="learningDonut2"></canvas>
+        <div class="learning-donut-center">
+          <span>التقدم</span>
+          <strong id="learningValue2">68.32%</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="learning-donut-card">
+      <h4>(3-1-1-2)</h4>
+      <div class="learning-donut-wrap">
+        <canvas id="learningDonut3"></canvas>
+        <div class="learning-donut-center">
+          <span>التقدم</span>
+          <strong id="learningValue3">62.95%</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="learning-donut-card">
+      <h4>(3-1-1-3)</h4>
+      <div class="learning-donut-wrap">
+        <canvas id="learningDonut4"></canvas>
+        <div class="learning-donut-center">
+          <span>التقدم</span>
+          <strong id="learningValue4">64.39%</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="studentGuidanceSection" class="panel panel-large" data-page-section style="display: none;">
+  <div class="panel-head">
+    <h3>مؤشرات مجال التوجيه الطلابي</h3>
+    <p class="panel-subtitle">عرض تقدم مجال التوجيه الطلابي عبر الأعمدة والدونات</p>
+  </div>
+
+  <div class="learning-overview-card">
+    <div class="learning-bar-header">
+      <h4>مقارنة مؤشرات مجال التوجيه الطلابي</h4>
+    </div>
+    <div class="learning-bar-wrap">
+      <canvas id="studentGuidanceBarChart"></canvas>
+    </div>
+  </div>
+
+  <div class="learning-donuts-grid">
+    <div class="learning-donut-card learning-main-donut-card">
+      <h4>الإنجاز العام لمجال التوجيه الطلابي</h4>
+      <div class="learning-donut-wrap">
+        <canvas id="studentGuidanceMainDonut"></canvas>
+        <div class="learning-donut-center">
+          <span>التقدم</span>
+          <strong id="studentGuidanceMainValue">67.25%</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="learning-donut-card">
+      <h4 id="studentGuidanceLabel1">(1-2-1-5)</h4>
+      <div class="learning-donut-wrap">
+        <canvas id="studentGuidanceDonut1"></canvas>
+        <div class="learning-donut-center">
+          <span>التقدم</span>
+          <strong id="studentGuidanceValue1">72.25%</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="learning-donut-card">
+      <h4 id="studentGuidanceLabel2">(1-3-1-2)</h4>
+      <div class="learning-donut-wrap">
+        <canvas id="studentGuidanceDonut2"></canvas>
+        <div class="learning-donut-center">
+          <span>التقدم</span>
+          <strong id="studentGuidanceValue2">66.75%</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="learning-donut-card">
+      <h4 id="studentGuidanceLabel3">(3-2-1-5)</h4>
+      <div class="learning-donut-wrap">
+        <canvas id="studentGuidanceDonut3"></canvas>
+        <div class="learning-donut-center">
+          <span>التقدم</span>
+          <strong id="studentGuidanceValue3">67.50%</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="learning-donut-card">
+      <h4 id="studentGuidanceLabel4">(4-1-1-3)</h4>
+      <div class="learning-donut-wrap">
+        <canvas id="studentGuidanceDonut4"></canvas>
+        <div class="learning-donut-center">
+          <span>التقدم</span>
+          <strong id="studentGuidanceValue4">62.50%</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="schoolActivitiesSection" class="panel panel-large" data-page-section style="display: none;">
+  <div class="panel-head">
+    <h3>مؤشرات مجال الأنشطة المدرسية</h3>
+    <p class="panel-subtitle">عرض تقدم مجال الأنشطة المدرسية عبر الأعمدة والدونات</p>
+  </div>
+
+  <div class="learning-overview-card">
+    <div class="learning-bar-header">
+      <h4>مقارنة مؤشرات مجال الأنشطة المدرسية</h4>
+    </div>
+    <div class="learning-bar-wrap">
+      <canvas id="schoolActivitiesBarChart"></canvas>
+    </div>
+  </div>
+
+  <div class="learning-donuts-grid">
+    <div class="learning-donut-card learning-main-donut-card">
+      <h4>الإنجاز العام لمجال الأنشطة المدرسية</h4>
+      <div class="learning-donut-wrap">
+        <canvas id="schoolActivitiesMainDonut"></canvas>
+        <div class="learning-donut-center">
+          <span>التقدم</span>
+          <strong id="schoolActivitiesMainValue">70.08%</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="learning-donut-card">
+      <h4 id="schoolActivitiesLabel1">(1-2-1-6)</h4>
+      <div class="learning-donut-wrap">
+        <canvas id="schoolActivitiesDonut1"></canvas>
+        <div class="learning-donut-center">
+          <span>التقدم</span>
+          <strong id="schoolActivitiesValue1">71%</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="learning-donut-card">
+      <h4 id="schoolActivitiesLabel2">(1-3-1-3)</h4>
+      <div class="learning-donut-wrap">
+        <canvas id="schoolActivitiesDonut2"></canvas>
+        <div class="learning-donut-center">
+          <span>التقدم</span>
+          <strong id="schoolActivitiesValue2">66.25%</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="learning-donut-card">
+      <h4 id="schoolActivitiesLabel3">(3-2-1-4)</h4>
+      <div class="learning-donut-wrap">
+        <canvas id="schoolActivitiesDonut3"></canvas>
+        <div class="learning-donut-center">
+          <span>التقدم</span>
+          <strong id="schoolActivitiesValue3">73%</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="continuousDevelopmentSection" class="panel panel-large" data-page-section style="display: none;">
+  <div class="panel-head">
+    <h3>مؤشرات مجال التطوير المستمر</h3>
+    <p class="panel-subtitle">عرض تقدم مجال التطوير المستمر عبر الأعمدة والدونات</p>
+  </div>
+
+  <div class="learning-overview-card">
+    <div class="learning-bar-header">
+      <h4>مقارنة مؤشرات مجال التطوير المستمر</h4>
+    </div>
+    <div class="learning-bar-wrap">
+      <canvas id="continuousDevelopmentBarChart"></canvas>
+    </div>
+  </div>
+
+  <div class="learning-donuts-grid">
+    <div class="learning-donut-card learning-main-donut-card">
+      <h4>الإنجاز العام لمجال التطوير المستمر</h4>
+      <div class="learning-donut-wrap">
+        <canvas id="continuousDevelopmentMainDonut"></canvas>
+        <div class="learning-donut-center">
+          <span>التقدم</span>
+          <strong id="continuousDevelopmentMainValue">69.92%</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="learning-donut-card">
+      <h4 id="continuousDevelopmentLabel1">(1-4-1-1)</h4>
+      <div class="learning-donut-wrap">
+        <canvas id="continuousDevelopmentDonut1"></canvas>
+        <div class="learning-donut-center">
+          <span>التقدم</span>
+          <strong id="continuousDevelopmentValue1">62.50%</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="learning-donut-card">
+      <h4 id="continuousDevelopmentLabel2">(1-4-1-4)</h4>
+      <div class="learning-donut-wrap">
+        <canvas id="continuousDevelopmentDonut2"></canvas>
+        <div class="learning-donut-center">
+          <span>التقدم</span>
+          <strong id="continuousDevelopmentValue2">72.50%</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="learning-donut-card">
+      <h4 id="continuousDevelopmentLabel3">(2-2-1-3)</h4>
+      <div class="learning-donut-wrap">
+        <canvas id="continuousDevelopmentDonut3"></canvas>
+        <div class="learning-donut-center">
+          <span>التقدم</span>
+          <strong id="continuousDevelopmentValue3">74.75%</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+       <section id="improvementsSection" class="panel panel-large" data-page-section style="display: none;">
+  <div class="panel-head">
+    <h3>التحسينات</h3>
+    <p class="panel-subtitle">إضافة ومتابعة إجراءات التحسين المرتبطة بالمؤشرات المدرسية</p>
+  </div>
+<section class="panel chart-panel donut-panel improvements-status-panel">
+  <div class="panel-head">
+    <h3>متابعة تنفيذ التحسينات</h3>
+    <p class="panel-subtitle">عرض بصري لحالة تنفيذ خطط التحسين المدرسي</p>
+  </div>
+
+  <div class="donut-chart-wrap">
+    <canvas id="improvementsStatusChart"></canvas>
+    <div class="donut-center-label">
+      <span>إجمالي</span>
+      <strong id="improvementsStatusTotal">0</strong>
+      <small>تحسين</small>
+    </div>
+  </div>
+
+  <div class="status-summary-grid improvements-status-grid">
+    <div class="status-summary-card neutral-card">
+      <span class="dot neutral-dot"></span>
+      <div>
+        <h4>لم يبدأ</h4>
+        <strong id="notStartedCount">0</strong>
+      </div>
+    </div>
+
+    <div class="status-summary-card good-card">
+      <span class="dot good-dot"></span>
+      <div>
+        <h4>جارٍ التنفيذ</h4>
+        <strong id="inProgressCount">0</strong>
+      </div>
+    </div>
+
+    <div class="status-summary-card warning-card">
+      <span class="dot warning-dot"></span>
+      <div>
+        <h4>مكتمل جزئيًا</h4>
+        <strong id="partialCount">0</strong>
+      </div>
+    </div>
+
+    <div class="status-summary-card done-card">
+      <span class="dot done-dot"></span>
+      <div>
+        <h4>مكتمل</h4>
+        <strong id="completedCount">0</strong>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <div class="improvements-form-card">
+    <h4>إضافة تحسين جديد</h4>
+
+    <div class="improvements-form-grid">
+      <div class="form-group">
+        <label for="improvementTitle">عنوان التحسين</label>
+        <input type="text" id="improvementTitle" placeholder="مثال: تعزيز مشاركة الأسرة" />
+      </div>
+
+      <div class="form-group">
+        <label for="improvementDomain">المجال</label>
+        <select id="improvementDomain">
+          <option value="">اختر المجال</option>
+          <option value="التدريس">التدريس</option>
+          <option value="نواتج التعلم">نواتج التعلم</option>
+          <option value="التوجيه الطلابي">التوجيه الطلابي</option>
+          <option value="الأنشطة المدرسية">الأنشطة المدرسية</option>
+          <option value="التطوير المستمر">التطوير المستمر</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="improvementIndicator">المؤشر المرتبط</label>
+        <input type="text" id="improvementIndicator" placeholder="مثال: (1-3-1-2)" />
+      </div>
+
+      <div class="form-group">
+        <label for="improvementOwner">المسؤول</label>
+        <input type="text" id="improvementOwner" placeholder="مثال: المرشد الطلابي" />
+      </div>
+
+      <div class="form-group">
+        <label for="improvementStatus">الحالة</label>
+        <select id="improvementStatus">
+          <option value="">اختر الحالة</option>
+          <option value="لم يبدأ">لم يبدأ</option>
+          <option value="جارٍ التنفيذ">جارٍ التنفيذ</option>
+          <option value="مكتمل جزئيًا">مكتمل جزئيًا</option>
+          <option value="مكتمل">مكتمل</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="improvementProgress">نسبة التنفيذ %</label>
+        <input type="number" id="improvementProgress" min="0" max="100" placeholder="مثال: 60" />
+      </div>
+
+      <div class="form-group">
+        <label for="improvementStartDate">تاريخ البدء</label>
+        <input type="date" id="improvementStartDate" />
+      </div>
+
+      <div class="form-group">
+        <label for="improvementTargetDate">التاريخ المستهدف</label>
+        <input type="date" id="improvementTargetDate" />
+      </div>
+
+      <div class="form-group form-group-full">
+        <label for="improvementDescription">وصف التحسين</label>
+        <textarea id="improvementDescription" rows="4" placeholder="اكتب وصفًا مختصرًا لإجراء التحسين..."></textarea>
+      </div>
+
+      <div class="form-group form-group-full">
+        <label for="improvementFollowUpNote">ملاحظة متابعة</label>
+        <textarea id="improvementFollowUpNote" rows="3" placeholder="اكتب آخر ملاحظة متابعة أو ما تم تنفيذه..."></textarea>
+      </div>
+    </div>
+<div class="form-group form-group-full">
+  <label for="improvementEvidenceLink">رابط الشاهد</label>
+  <input type="text" id="improvementEvidenceLink" placeholder="ضع رابط الشاهد المرتبط بالتحسين" />
+</div>
+
+
+    <div class="form-actions">
+      <button id="saveImprovementBtn" type="button">حفظ التحسين</button>
+      <span id="improvementSaveMsg"></span>
+    </div>
+  </div>
+
+  <div class="improvements-list-wrap">
+    <h4>قائمة التحسينات</h4>
+    <div id="improvementsList" class="mini-list"></div>
+  </div>
+</section>
+
+        <section id="evidenceSection" class="panel panel-large" data-page-section style="display: none;">
+  <div class="panel-head">
+    <h3>الشواهد</h3>
+    <p class="panel-subtitle">إضافة الشواهد وربطها مباشرة بالمجال والمؤشر داخل النظام</p>
+  </div>
+
+<section class="panel chart-panel donut-panel evidence-status-panel">
+  <div class="panel-head">
+    <h3>متابعة حالة الشواهد</h3>
+    <p class="panel-subtitle">عرض بصري لحالة الشواهد المدرسية داخل النظام</p>
+  </div>
+
+  <div class="donut-chart-wrap">
+    <canvas id="evidenceStatusChart"></canvas>
+    <div class="donut-center-label">
+      <span>إجمالي</span>
+      <strong id="evidenceStatusTotal">0</strong>
+      <small>شاهد</small>
+    </div>
+  </div>
+
+  <div class="status-summary-grid evidence-status-grid">
+    <div class="status-summary-card neutral-card">
+      <span class="dot neutral-dot"></span>
+      <div>
+        <h4>غير مكتمل</h4>
+        <strong id="evidenceIncompleteCount">0</strong>
+      </div>
+    </div>
+
+    <div class="status-summary-card good-card">
+      <span class="dot good-dot"></span>
+      <div>
+        <h4>مكتمل</h4>
+        <strong id="evidenceCompleteCount">0</strong>
+      </div>
+    </div>
+
+    <div class="status-summary-card warning-card">
+      <span class="dot warning-dot"></span>
+      <div>
+        <h4>يحتاج مراجعة</h4>
+        <strong id="evidenceReviewCount">0</strong>
+      </div>
+    </div>
+
+  </div>
+</section>
+  <div class="improvements-form-card">
+    <h4>إضافة شاهد جديد</h4>
+
+    <div class="improvements-form-grid">
+      <div class="form-group">
+        <label for="evidenceTitle">عنوان الشاهد</label>
+        <input type="text" id="evidenceTitle" placeholder="مثال: محضر اجتماع فريق التحسين" />
+      </div>
+
+      <div class="form-group">
+        <label for="evidenceDomain">المجال</label>
+        <select id="evidenceDomain">
+          <option value="">اختر المجال</option>
+          <option value="التدريس">التدريس</option>
+          <option value="نواتج التعلم">نواتج التعلم</option>
+          <option value="التوجيه الطلابي">التوجيه الطلابي</option>
+          <option value="الأنشطة المدرسية">الأنشطة المدرسية</option>
+          <option value="التطوير المستمر">التطوير المستمر</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="evidenceIndicator">المؤشر المرتبط</label>
+        <input type="text" id="evidenceIndicator" placeholder="مثال: (1-3-1-2)" />
+      </div>
+
+      <div class="form-group">
+        <label for="evidenceType">نوع الشاهد</label>
+        <select id="evidenceType">
+          <option value="">اختر النوع</option>
+          <option value="محضر">محضر</option>
+          <option value="تقرير">تقرير</option>
+          <option value="صورة">صورة</option>
+          <option value="رابط">رابط</option>
+          <option value="ملف">ملف</option>
+          <option value="أخرى">أخرى</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="evidenceOwner">الجهة / المسؤول</label>
+        <input type="text" id="evidenceOwner" placeholder="مثال: قائد المدرسة" />
+      </div>
+
+      <div class="form-group">
+        <label for="evidenceDate">تاريخ الشاهد</label>
+        <input type="date" id="evidenceDate" />
+      </div>
+
+      <div class="form-group form-group-full">
+        <label for="evidenceDescription">وصف الشاهد</label>
+        <textarea id="evidenceDescription" rows="4" placeholder="اكتب وصفًا مختصرًا للشاهد..."></textarea>
+      </div>
+
+      <div class="form-group form-group-full">
+        <label for="evidenceLink">رابط Google Drive</label>
+        <input type="text" id="evidenceLink" placeholder="ضع رابط الشاهد أو اسم الملف أو مرجع الحفظ" />
+      </div>
+    </div>
+
+    <div class="form-actions">
+      <button id="saveEvidenceBtn" type="button">حفظ الشاهد</button>
+      <span id="evidenceSaveMsg"></span>
+    </div>
+  </div>
+
+  <div class="improvements-list-wrap">
+    <h4>قائمة الشواهد</h4>
+    <div id="evidenceList" class="mini-list"></div>
+  </div>
+</section>
+
+        <section id="updatesSection" class="panel panel-large" data-page-section style="display: none;">
+  <div class="panel-head">
+    <h3>سجل متابعة المشروع</h3>
+    <p class="panel-subtitle">توثيق مستمر لما تم تنفيذه داخل مشروع التميز وربطه بالمجال والمؤشر والعنصر المرتبط</p>
+  </div>
+
+  <div class="improvements-form-card">
+    <h4>إضافة متابعة جديدة</h4>
+
+    <div class="improvements-form-grid">
+      <div class="form-group">
+        <label for="updateTitle">عنوان المتابعة</label>
+        <input type="text" id="updateTitle" placeholder="مثال: إضافة شاهد جديد" />
+      </div>
+
+      <div class="form-group">
+        <label for="updateRelatedType">نوع المتابعة</label>
+        <select id="updateRelatedType">
+          <option value="">اختر النوع</option>
+          <option value="شاهد">شاهد</option>
+          <option value="تحسين">تحسين</option>
+          <option value="مؤشر">مؤشر</option>
+          <option value="مجال">مجال</option>
+          <option value="متابعة تنفيذ">متابعة تنفيذ</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="updateDomain">المجال</label>
+        <select id="updateDomain">
+          <option value="">اختر المجال</option>
+          <option value="التدريس">التدريس</option>
+          <option value="نواتج التعلم">نواتج التعلم</option>
+          <option value="التوجيه الطلابي">التوجيه الطلابي</option>
+          <option value="الأنشطة المدرسية">الأنشطة المدرسية</option>
+          <option value="التطوير المستمر">التطوير المستمر</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="updateIndicator">المؤشر المرتبط</label>
+        <input type="text" id="updateIndicator" placeholder="مثال: (1-4-1-1)" />
+      </div>
+
+      <div class="form-group">
+        <label for="updateRelatedName">العنصر المرتبط</label>
+        <input type="text" id="updateRelatedName" placeholder="مثال: محضر اجتماع فريق التميز" />
+      </div>
+
+      <div class="form-group">
+        <label for="updateDate">تاريخ المتابعة</label>
+        <input type="date" id="updateDate" />
+      </div>
+
+      <div class="form-group form-group-full">
+        <label for="updateSummary">ملخص المتابعة</label>
+        <textarea id="updateSummary" rows="4" placeholder="اكتب وصفًا مختصرًا لما تم تنفيذه أو تحديثه..."></textarea>
+      </div>
+    </div>
+
+    <div class="form-actions">
+      <button id="saveUpdateBtn" type="button">حفظ المتابعة</button>
+      <span id="updateSaveMsg"></span>
+    </div>
+  </div>
+
+  <div class="improvements-list-wrap">
+    <h4>سجل المتابعة</h4>
+    <div id="updatesList" class="mini-list"></div>
+  </div>
+</section>
+
+      <section id="reportsSection" class="panel panel-large" data-page-section style="display: none;">
+  <div class="panel-head">
+    <h3>التقارير</h3>
+    <p class="panel-subtitle">ملخص تنفيذي نهائي لحالة مشروع التميز المدرسي اعتمادًا على المؤشرات والتحسينات والشواهد وسجل المتابعة</p>
+  </div>
+
+  <div class="reports-actions-bar">
+  <button id="previewProjectReportBtn" type="button">عرض التقرير التربوي</button>
+  <button id="printProjectReportBtn" type="button">طباعة التقرير</button>
+  <button id="exportProjectReportWordBtn" type="button">تصدير Word</button>
+</div>
+
+  <div class="domain-reports-grid">
+  <button id="previewTeachingReportBtn" type="button">عرض تقرير مجال التدريس</button>
+  <button id="previewLearningReportBtn" type="button">عرض تقرير نواتج التعلم</button>
+  <button id="previewStudentGuidanceReportBtn" type="button">عرض تقرير التوجيه الطلابي</button>
+  <button id="previewSchoolActivitiesReportBtn" type="button">عرض تقرير الأنشطة المدرسية</button>
+  <button id="previewContinuousDevelopmentReportBtn" type="button">عرض تقرير التطوير المستمر</button>
+  <button id="printDomainReportBtn" type="button">طباعة التقرير الحالي</button>
+</div>
+
+  <div class="report-preview-grid">
+    <div class="report-preview-card">
+      <h4>الجاهزية العامة</h4>
+      <p id="reportReadinessText">جارٍ احتساب مستوى الجاهزية العامة للمشروع...</p>
+    </div>
+
+    <div class="report-preview-card">
+      <h4>ملخص المؤشرات</h4>
+      <p id="reportIndicatorsSummary">جارٍ تحميل ملخص المؤشرات...</p>
+    </div>
+
+    <div class="report-preview-card">
+      <h4>ملخص التحسينات</h4>
+      <p id="reportImprovementsSummary">جارٍ تحميل ملخص التحسينات...</p>
+    </div>
+
+    <div class="report-preview-card">
+      <h4>ملخص الشواهد</h4>
+      <p id="reportEvidenceSummary">جارٍ تحميل ملخص الشواهد...</p>
+    </div>
+
+    <div class="report-preview-card">
+      <h4>ملخص المتابعة</h4>
+      <p id="reportFollowupSummary">جارٍ تحميل ملخص سجل المتابعة...</p>
+    </div>
+
+    <div class="report-preview-card">
+      <h4>القراءة الختامية</h4>
+      <p id="reportFinalSummary">جارٍ إعداد القراءة الختامية للمشروع...</p>
+    </div>
+  </div>
+<div id="reportLetterhead" style="display:none;">
+  <div class="report-letterhead">
+    <div class="report-letterhead-side">
+      <h4>وزارة التعليم</h4>
+      <p>الإدارة العامة للتعليم بمنطقة المدينة المنورة</p>
+      <p>مدرسة معاذ بن الحارث الابتدائية</p>
+    </div>
+
+    <div class="report-letterhead-center">
+      <h2>لوحة قيادة التميز المدرسي</h2>
+      <p>تقرير رسمي معتمد من لجنة التميز</p>
+    </div>
+
+    <div class="report-letterhead-side">
+      <h4>العام الدراسي 1447هـ</h4>
+      <p><span id="reportAcademicYearHead">...</span></p>
+      
+    </div>
+  </div>
+</div>
+
+  <div id="printableProjectReport" class="printable-report-card" style="display:none;">
+  <img src="template-bg.png" class="print-template-bg" alt="قالب الطباعة">
+  <div id="printableProjectReportContent" class="printable-report-content"></div>
+</div>
+</section>
+<section id="alertsSection" class="panel panel-large" data-page-section style="display: none;">
+  <div class="panel-head">
+    <h3>مركز التنبيهات الذكي</h3>
+    <p class="panel-subtitle">قراءة تحليلية تفاعلية لأولويات التحسين والفرص والتحديات داخل مشروع التميز المدرسي</p>
+  </div>
+
+  <div class="alerts-top-grid">
+    <div class="smart-alert-kpi critical-kpi">
+      <span>أولوية حرجة</span>
+      <strong id="criticalAlertCount">0</strong>
+      <small>تنبيه</small>
+    </div>
+
+    <div class="smart-alert-kpi high-kpi">
+      <span>أولوية عالية</span>
+      <strong id="highAlertCount">0</strong>
+      <small>تنبيه</small>
+    </div>
+
+    <div class="smart-alert-kpi medium-kpi">
+      <span>أولوية متابعة</span>
+      <strong id="mediumAlertCount">0</strong>
+      <small>تنبيه</small>
+    </div>
+
+    <div class="smart-alert-kpi insight-kpi">
+      <span>إجمالي الرؤى</span>
+      <strong id="insightAlertCount">0</strong>
+      <small>تحليل</small>
+    </div>
+  </div>
+
+  <div class="alerts-filter-bar">
+    <button type="button" class="alert-filter-btn active" data-alert-filter="all">الكل</button>
+    <button type="button" class="alert-filter-btn" data-alert-filter="critical">حرج</button>
+    <button type="button" class="alert-filter-btn" data-alert-filter="high">عالٍ</button>
+    <button type="button" class="alert-filter-btn" data-alert-filter="medium">متابعة</button>
+    <button type="button" class="alert-filter-btn" data-alert-filter="insight">تحليل</button>
+  </div>
+  <div class="alerts-status-filter-bar">
+  <button type="button" class="alert-status-btn active" data-alert-status="all">كل الحالات</button>
+  <button type="button" class="alert-status-btn" data-alert-status="new">جديد</button>
+  <button type="button" class="alert-status-btn" data-alert-status="in_progress">قيد المعالجة</button>
+  <button type="button" class="alert-status-btn" data-alert-status="deferred">مؤجل</button>
+  <button type="button" class="alert-status-btn" data-alert-status="resolved">تمت المعالجة</button>
+  <button type="button" class="alert-status-btn" data-alert-status="leader_action">يتطلب تدخلًا مباشرًا من قائد المدرسة</button>
+</div>
+<div class="domain-insights-wrap">
+  <h4 class="domain-insights-title">رؤى المجالات المتعثرة</h4>
+  <div id="domainInsightsList" class="domain-insights-grid"></div>
+</div>
+
+  <div id="smartAlertsList" class="smart-alerts-list"></div>
+</section>
+
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script type="module" src="app.js?v=13"></script>
+
+
+  
+</body>
+</html>
